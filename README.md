@@ -49,59 +49,70 @@ I'm interested in building useful products that combine thoughtful user experien
 
 ## `02` - Tech Stack
 
+<div align="center">
+
 ### Languages
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python" alt="HTML, CSS, JavaScript, TypeScript, Python" />
-</p>
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind" />
 
-### Frontend & Frameworks
+### Databases & Tools
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,git,github,npm,vscode" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite" alt="React and Vite" />
-</p>
+### AI & Development
+<img src="https://skillicons.dev/icons?i=swift,figma,swiftui" />
 
-### Backend & AI
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase" alt="Node.js, Express, Firebase" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-AI%20Integration-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-</p>
-
-### Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Git, GitHub, VS Code, Vercel" />
-</p>
+</div>
 
 ---
 
 ## `03` - Selected Projects
 
-### Pathfinder - AI Career Navigator
+### RetryFlow
+**Resilient asynchronous retry utility for JavaScript.**
 
-An AI-powered career guidance application that helps users navigate their career paths through personalised roadmaps and actionable recommendations.
+A published npm package that simplifies reliable asynchronous operations with configurable retry strategies and execution controls.
 
-- Personalised career roadmaps
-- Skill-gap analysis and recruiter expectations
-- Project recommendations and internship planning
-- AI-powered guidance using Google Gemini
+- Exponential backoff with jitter.
+- Configurable retry conditions and callbacks.
+- Operation timeouts and AbortController cancellation.
+- Custom retry policies and structured error handling.
+- Automated testing with 15 passing tests.
 
-**Stack:** React · TypeScript · Vite · Google Gemini API · Vercel
+**Stack:** JavaScript · Node.js · npm · Vitest
 
-<a href="https://github.com/puneet2946">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
-</a>
+[Repository](https://github.com/puneet2946/RetryFlow) · [npm Package](https://www.npmjs.com/package/@puneet2946/retryflow)
 
-### CineSearch - Movie & TV Explorer
+### Phone Controller
+**Turning an iPhone into a real-time Mac game controller.**
 
-A web application for searching and exploring movies and television shows through a clean, responsive interface.
+A native controller application exploring low-latency communication between iPhone and Mac.
 
-- Search and explore entertainment content
-- Responsive user interface
-- Interactive frontend experience
+- Motion-based steering input.
+- Touch-sensitive throttle and brake controls.
+- Real-time input transmission.
+- Native MIDI integration experiments.
+- Exploring a seamless wired connection experience.
 
-**Stack:** HTML · CSS · JavaScript
+**Stack:** Swift · SwiftUI · TypeScript · Node.js · MIDI
+
+*Status: In development.*
+
+### Traject
+**AI-powered resume analysis and improvement for engineers.**
+
+An AI-driven product focused on helping engineers build stronger, more effective resumes through structured analysis and actionable feedback.
+
+- PDF resume parsing and structured data extraction.
+- Bullet-level diagnostics and improvement suggestions.
+- Editable AI-generated rewrites.
+- Factual accuracy and non-fabrication safeguards.
+- Resume export workflow.
+
+**Stack:** TypeScript · React · Prisma · PostgreSQL · LLM APIs
+
+*Status: In development.*
 
 ---
 
@@ -123,11 +134,19 @@ A web application for searching and exploring movies and television shows throug
 
 ## `05` - Currently Working On
 
-- Strengthening full-stack development fundamentals.
-- Improving problem-solving skills through DSA.
-- Exploring practical AI integrations in web applications.
-- Building projects that solve real problems.
-- Becoming a better engineer, one commit at a time.
+- **Phone Controller** — Building a native iPhone-to-Mac controller experience with responsive motion and touch inputs.
+- **Traject** — Developing an AI-powered resume analysis and rewriting workflow.
+- **Backend Engineering** — Strengthening API design, database architecture, asynchronous programming and system fundamentals.
+- **Data Structures & Algorithms** — Improving problem-solving and algorithmic thinking.
+- **Applied AI** — Exploring LLM integration, AI agents and practical AI-powered applications.
+
+<br/>
+
+<div align="center">
+
+**BUILD · LEARN · SHIP**
+
+</div>
 
 ---
 
@@ -135,17 +154,26 @@ A web application for searching and exploring movies and television shows throug
 
 <div align="center">
 
-<a href="https://github.com/puneet2946">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+I'm always open to connecting with developers, builders and people working on interesting technology.
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<br/>
+
+<a href="https://github.com/puneet2946">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://linkedin.com/in/puneet-kumar-72a147338">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:puneet2946@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<i>Consistency > Perfection.</i><br/>
-<sub>Learning continuously. Building intentionally.</sub>
+<i>"Great things are built one iteration at a time."</i>
+
+<br/>
+
+<sub>BUILD • LEARN • SHIP</sub>
 
 </div>
