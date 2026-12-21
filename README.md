@@ -67,52 +67,33 @@ I'm interested in building useful products that combine thoughtful user experien
 
 ---
 
-## `03` - Selected Projects
+## 03 - Featured Projects
 
-### RetryFlow
-**Resilient asynchronous retry utility for JavaScript.**
+A selection of projects I'm building, exploring, and contributing to.
 
-A published npm package that simplifies reliable asynchronous operations with configurable retry strategies and execution controls.
+### [PhoneController](https://github.com/puneet2946/phone-controller)
+**iOS · macOS · Swift · CoreMotion · MIDI**
 
-- Exponential backoff with jitter.
-- Configurable retry conditions and callbacks.
-- Operation timeouts and AbortController cancellation.
-- Custom retry policies and structured error handling.
-- Automated testing with 15 passing tests.
+A USB-C-connected iPhone-to-Mac controller that transforms iPhone motion and touch inputs into real-time game controls. Built with a native iOS app and a dedicated macOS companion.
 
-**Stack:** JavaScript · Node.js · npm · Vitest
+### [Velora](https://github.com/puneet2946/Velora)
+**macOS · Swift · SwiftUI**
 
-[Repository](https://github.com/puneet2946/RetryFlow) · [npm Package](https://www.npmjs.com/package/@puneet2946/retryflow)
+A premium native macOS music controller focused on bringing playback controls from multiple music platforms into a unified desktop experience.
 
-### Phone Controller
-**Turning an iPhone into a real-time Mac game controller.**
+### [RetryFlow](https://github.com/puneet2946/RetryFlow)
+**JavaScript · Node.js · npm · Vitest**
 
-A native controller application exploring low-latency communication between iPhone and Mac.
+A lightweight, configurable asynchronous retry utility featuring exponential backoff, jitter, timeouts, cancellation, and custom retry conditions.
 
-- Motion-based steering input.
-- Touch-sensitive throttle and brake controls.
-- Real-time input transmission.
-- Native MIDI integration experiments.
-- Exploring a seamless wired connection experience.
+### [JSON Schema Contributions](https://github.com/json-schema-org/website)
+**Open Source · TypeScript · JavaScript · JSON Schema**
 
-**Stack:** Swift · SwiftUI · TypeScript · Node.js · MIDI
+Contributing to the JSON Schema ecosystem through bug fixes, improvements, and meaningful contributions across its open-source projects.
 
-*Status: In development.*
+---
 
-### Traject
-**AI-powered resume analysis and improvement for engineers.**
-
-An AI-driven product focused on helping engineers build stronger, more effective resumes through structured analysis and actionable feedback.
-
-- PDF resume parsing and structured data extraction.
-- Bullet-level diagnostics and improvement suggestions.
-- Editable AI-generated rewrites.
-- Factual accuracy and non-fabrication safeguards.
-- Resume export workflow.
-
-**Stack:** TypeScript · React · Prisma · PostgreSQL · LLM APIs
-
-*Status: In development.*
+*Building independently, learning continuously, and contributing to open source.*
 
 ---
 
